@@ -1,0 +1,9 @@
+{
+  "height": 256,
+  "width": 256,
+  "channels": 3,
+  "original_size": 196608,
+  "encrypted_size": 196608,
+  "mode": "CTR",
+  "nonce": "a226c6361a77cb75"
+}

@@ -1,0 +1,8 @@
+{
+  "height": 256,
+  "width": 256,
+  "channels": 3,
+  "original_size": 196608,
+  "encrypted_size": 196624,
+  "mode": "ECB"
+}

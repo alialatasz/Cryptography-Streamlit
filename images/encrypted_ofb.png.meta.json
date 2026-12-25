@@ -1,0 +1,9 @@
+{
+  "height": 256,
+  "width": 256,
+  "channels": 3,
+  "original_size": 196608,
+  "encrypted_size": 196608,
+  "mode": "OFB",
+  "iv": "c1e7cd5973bf2fdb53ffe5ea4c26f49b"
+}
